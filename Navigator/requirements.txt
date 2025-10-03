@@ -1,5 +1,5 @@
-umap-learn==0.53
-scikit-learn==1.4.1
+umap-learn==0.5.3
+scikit-learn==1.4.2
 scipy==1.12.0
 streamlit==1.32.0
 openai==1.9.0
